@@ -40,7 +40,7 @@ FLTraitCluster >> materializePostInstance: aTrait with: aDecoder [
 		initialize;
 		"#initialize sets Object as the superclass
 		but the superclass of traits is nil"
-		basicSuperclass: nil;
+		superclass: nil;
 		setName: name;
 		environment: environment.
 
